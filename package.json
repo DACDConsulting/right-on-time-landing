@@ -6,6 +6,6 @@
   "scripts": {
     "start": "npx serve .",
     "dev": "npx serve .",
-    "build": "echo 'Static site - no build required'"
+    "build": "rm -rf dist && mkdir dist && cp index.html styles.css dist/ && cp -r images dist/ && touch dist/.nojekyll"
   }
 }
