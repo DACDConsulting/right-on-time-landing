@@ -6,6 +6,6 @@
   "scripts": {
     "start": "npx serve .",
     "dev": "npx serve .",
-    "build": "rm -rf dist && mkdir dist && cp index.html styles.css dist/ && cp -r images dist/ && touch dist/.nojekyll"
+    "build": "rm -rf dist && mkdir dist && cp index.html privacy.html styles.css dist/ && cp -r images dist/ && touch dist/.nojekyll"
   }
 }
